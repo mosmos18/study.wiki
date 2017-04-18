@@ -8,6 +8,6 @@
 * B
 * C
 # 참조링크
-[fver1004](https://github.com/fver1004/Test0416)
-[AA]
-[BB]
+[fver1004] (https://github.com/fver1004/Test0416)
+AA
+BB
